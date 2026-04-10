@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { background: #f5e6c8; }
+    .page { width: 100%; position: relative; display: inline-block; }
+    .bg-img { width: 100%; height: auto; display: block; }
+    .btn-wrap {
+      position: absolute;
+      left: 50%;
+      top: 72.5%;
+      transform: translateX(-50%);
+    }
+    .click-btn {
+      background: #f472b6;
+      color: white;
+      border: none;
+      border-radius: 999px;
+      padding: 11px 34px;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      letter-spacing: 0.5px;
+      box-shadow: 0 2px 10px rgba(244,114,182,0.45);
+      transition: background 0.2s, transform 0.1s;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-family: sans-serif;
+      white-space: nowrap;
+      text-decoration: none;
+    }
+    .click-btn:hover { background: #ec4899; transform: scale(1.05); }
+    .click-btn:active { transform: scale(0.97); }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <img class="bg-img" src="first.png" alt="Background Image" />
+      <a href="page2.html" class="click-btn">☝️ click me</a>
+    </div>
+  </div>
+</body>
+</html>

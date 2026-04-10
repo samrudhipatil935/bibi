@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday Bibhas</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { background: #f5e6c8; }
+    .page { width: 100%; position: relative; display: inline-block; }
+    .bg-img { width: 100%; height: auto; display: block; }
+
+    .boxes-layer {
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+    }
+
+    /* Top center box */
+    .box-top {
+      position: absolute;
+      left: 36.5%;
+      top: 10%;
+      width: 26%;
+      height: 37%;
+      cursor: pointer;
+      border-radius: 6px;
+      overflow: hidden;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    /* Bottom left box */
+    .box-left {
+      position: absolute;
+      left: 5.5%;
+      top: 43%;
+      width: 26%;
+      height: 40%;
+      cursor: pointer;
+      border-radius: 6px;
+      overflow: hidden;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    /* Bottom right box */
+    .box-right {
+      position: absolute;
+      right: 5.5%;
+      top: 43%;
+      width: 26%;
+      height: 40%;
+      cursor: pointer;
+      border-radius: 6px;
+      overflow: hidden;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .photo-box {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(180,160,140,0.25);
+      border: 2.5px dashed #b0947a;
+      border-radius: 6px;
+      color: #9c7a5e;
+      font-family: sans-serif;
+      font-size: 13px;
+      font-weight: 500;
+      text-decoration: none;
+      transition: background 0.2s, transform 0.2s;
+    }
+    .photo-box:hover {
+      background: rgba(244,114,182,0.18);
+      border-color: #f472b6;
+      color: #c2185b;
+      transform: scale(1.03);
+      box-shadow: 0 4px 16px rgba(244,114,182,0.25);
+    }
+    .photo-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 4px;
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <img class="bg-img" src="eheh.png" alt="Background Image" />
+  <!-- Top center box -->
+  <a href="page2_photo1.html" class="box-top" target="_blank">
+    <img src="photo1.png" alt="Photo 1" style="width:100%; height:100%; object-fit:cover; border-radius:6px; display:block;" />
+  </a>
+
+  <!-- Bottom left box -->
+  <a href="page2_photo2.html" class="box-left" target="_blank">
+    <img src="photo2.png" alt="Photo 2" style="width:100%; height:100%; object-fit:cover; border-radius:6px; display:block;" />
+  </a>
+
+  <!-- Bottom right box -->
+  <a href="page3.html" class="box-right" target="_blank">
+    <img src="WhatsApp Image 2026-04-10 at 6.22.23 PM.jpeg" alt="Photo 3" style="width:100%; height:100%; object-fit:cover; border-radius:6px; display:block;" />
+  </a>
+</div>
+  </div>
+</body>
+</html>

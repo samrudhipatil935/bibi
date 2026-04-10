@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ur Fav</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { background: #f7a8b8; }
+    .page { width: 100%; position: relative; display: inline-block; }
+    .bg-img { width: 100%; height: auto; display: block; }
+
+    .sign-text {
+      position: absolute;
+      left: 50%;
+      top: 9%;
+      transform: translateX(-50%);
+      font-family: 'Georgia', serif;
+      font-size: clamp(14px, 2.2vw, 28px);
+      font-weight: 700;
+      color: #3a0a1a;
+      letter-spacing: 1px;
+      pointer-events: none;
+      white-space: nowrap;
+    }
+
+    .video-wrap {
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      transform: translate(-50%, -45%);
+      width: 44%;
+      aspect-ratio: 16/9;
+      border-radius: 10px;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .video-placeholder {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: sans-serif;
+      font-size: 15px;
+      color: rgba(150,60,80,0.5);
+      border: 2px dashed rgba(200,80,100,0.3);
+      border-radius: 10px;
+      background: rgba(244,114,182,0.08);
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <img class="bg-img" src="Screenshot 2026-04-10 193159.png" alt="Background Image" />
+     <div class="video-wrap">
+  <video width="100%" height="100%" controls style="border-radius:12px; object-fit:cover;">
+    <source src="sambibi.mp4" type="video/mp4" />
+  </video>
+</div>
+  </div>
+</body>
+</html>
